@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Lebanon 3D · بلاد الأرز</title><link rel="icon" href="data:,"></head>
+<body data-mode="home">
+<canvas id="view"></canvas>
+<section id="archive"><small>BAALBEK · HISTORICAL STEREO</small><h2>Temple of Venus</h2><p>American Colony · c. 1900–1920<br>Drag to orbit · Scroll to zoom<br>Relative depth · Missing areas left open</p><button id="leaveScan">Back to map</button></section>
+<div id="shade"></div>
+<header><svg viewBox="0 0 50 42" width="48" fill="currentColor"><path d="M25 0 14 12h6L8 21h8L2 31l20-2-2 11h10l-2-11 20 2-14-10h8l-12-9h6Z"/></svg><strong>LEBANON <em>3D</em></strong><span>بلاد الأرز</span></header>
+<section id="home">
+<small><i></i> OPEN WORLD &nbsp; / &nbsp; LEBANON</small>
+<h1>LEBANON <em>3D</em></h1>
+<div class="sub">Drive the roads. Rediscover home.</div>
+<nav><button class="primary" id="play" disabled><b data-lucide="play"></b><span id="start">Loading roads…</span><kbd>↵</kbd></button>
+<button id="mapBtn"><b data-lucide="map"></b>Explore map<kbd>M</kbd></button>
+<button id="garageBtn"><b data-lucide="warehouse"></b>Garage<kbd>G</kbd></button>
+<button id="settingsBtn"><b data-lucide="settings-2"></b>Settings<kbd>Esc</kbd></button></nav>
+</section>
+<div id="place"><b data-lucide="map-pin"></b><div><small>CURRENT LOCATION</small><strong id="local">Chehim · شحيم</strong><span id="coords"></span></div></div>
+<section id="driving"><div id="poi"></div>
+<div id="actions"><button id="cam" title="Camera (C)"><b data-lucide="camera"></b></button><button id="light" title="Lights (L)"><b data-lucide="lightbulb"></b></button><button id="reset" title="Recover (R)"><b data-lucide="rotate-ccw"></b></button><button id="pause" title="Pause (Esc)"><b data-lucide="pause"></b></button></div>
+<div id="gps"></div><button id="radar" title="Map (M)"><canvas id="mini"></canvas><small>N</small></button>
+<div id="dial"><div id="gear">N</div><strong id="speed">000</strong><small>KM/H</small><div class="track"><div id="bar"></div></div></div>
+<div id="hint">W S &nbsp; Drive / brake　 A D &nbsp; Steer　 Space &nbsp; Handbrake　 M &nbsp; Map　 C &nbsp; Camera</div>
+<div id="touch"><button data-key="KeyA">◀</button><button data-key="KeyD">▶</button><div></div><button data-key="Space">P</button><button data-key="KeyS">▼</button><button data-key="KeyW">▲</button></div></section>
+<section id="map"><canvas id="atlas"></canvas>
+<aside><small>LEBANON &nbsp; / &nbsp; NATIONAL MAP</small>
+<input id="search" placeholder="Search Lebanon  ·  ابحث" autocomplete="off">
+<div class="row"><select id="filter"><option value="">All places</option><option value="city">Cities & towns</option><option value="village">Villages</option><option value="zone">Iklim register</option><option value="landmark">Landmarks</option></select><button id="fit">Country</button></div>
+<div id="trips"><small>DRIVES FROM CHEHIM</small><button id="coastal">Barja → Jiyeh <span>11.7 km ↗</span></button><button id="valley">Mazboud <span>4.0 km ↗</span></button></div><div id="results"></div>
+<div id="detail"><h2 id="pin"></h2><p id="status"></p><button id="travel" class="primary">Drive here</button><button id="scan" hidden>Explore historical 3D scan</button><button id="route">Set destination</button><button id="clear" hidden>Clear GPS</button><p id="notice"></p></div></aside>
+<div id="zoom"><button id="plus">+</button><button id="minus">−</button><button id="locate"><b data-lucide="locate-fixed"></b></button></div>
+</section>
+<section id="garage" class="panel"><small>GARAGE &nbsp; / &nbsp; UNBRANDED PROTOTYPES</small><h2 id="carname"></h2><div id="cars"></div><p id="spec"></p><small>BODY PAINT</small><div id="colors" class="row"></div><label>Paint finish<select id="finish"><option>Clearcoat</option><option>Metallic</option><option>Gloss</option><option>Satin</option></select></label><button id="go" class="primary">Select & drive</button></section>
+<section id="settings" class="panel"><small>GAME OPTIONS</small><h2>Settings</h2><label>Graphics<select id="quality"><option>Low</option><option selected>Medium</option><option>High</option></select></label><label>Sunlight<select id="time"><option>Afternoon</option><option>Sunset</option><option>Dusk</option></select></label><label>Weather<select id="weather"><option>Clear</option><option>Rain</option><option>Changing</option></select></label>
+<label>Atmospheric haze<select id="haze"><option>Light</option><option selected>Natural</option><option>Dense</option></select></label>
+<label>Day and night cycle<input type="checkbox" id="cycle"></label>
+<label>Street activity<input type="checkbox" id="streetLife" checked></label>
+<label>Motion blur · Medium / High<input type="checkbox" id="blur" checked style="height:20px;width:20px;accent-color:#80efc2"></label>
+<p>W / S　 Accelerate · brake · reverse<br>A / D　 Steer　 ·　 Space　 Handbrake<br>C　 Camera　 ·　 Drag to look around<br>H　 Horn　 ·　 L　 Headlights<br>R　 Recover　 ·　 M　 Map　 ·　 G　 Garage</p><button id="done" class="primary">Done</button></section>
+<button id="back" aria-label="Back"><b data-lucide="x"></b></button>
+<footer><a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a> · GeoNames · Copernicus DEM & Sentinel-2 · <a href="/credits.txt" target="_blank">Credits</a></footer>
+<div id="toast"></div>
+<div id="flood" role="status"><div id="stall">ENGINE FLOODED</div><div id="end"><strong>METET</strong><button id="returnRoad">Return to road <kbd>R</kbd></button></div></div><script type="module" src="/src/main.ts"></script></body></html>

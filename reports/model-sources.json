@@ -1,0 +1,152 @@
+{
+  "red-sedan-car": {
+    "source": "https://mint.gg/free-3d-models/red-sedan-car",
+    "license": "CC0",
+    "sha256": "4e1036c7e593654b5e86d40b9d31b59339b0144927f7544a1b15a8f66dedd452",
+    "triangles": [
+      19696,
+      5106
+    ],
+    "original": 19696
+  },
+  "1990s-luxury-sedan": {
+    "source": "https://mint.gg/free-3d-models/1990s-luxury-sedan",
+    "license": "CC0",
+    "sha256": "0880e5648b4ce7ca987e938255e621a8e7e7e15ed245cc2b9160c87740166061",
+    "triangles": [
+      19772,
+      4386
+    ],
+    "original": 19772
+  },
+  "silver-luxury-suv": {
+    "source": "https://mint.gg/free-3d-models/silver-luxury-suv",
+    "license": "CC0",
+    "sha256": "481eb7c55f8473a5a742937972becb6ffb1ab8b3a594fd2056cff6334d0744e8",
+    "triangles": [
+      18684,
+      4935
+    ],
+    "original": 18684
+  },
+  "silver-sedan-car": {
+    "source": "https://mint.gg/free-3d-models/silver-sedan-car",
+    "license": "CC0",
+    "sha256": "2d8ddf500d0c52fba30eb434afc0cf8d1efec6136ce9acc344c4c94a64041e63",
+    "triangles": [
+      8499,
+      4905
+    ],
+    "original": 19736
+  },
+  "blue-sedan-car": {
+    "source": "https://mint.gg/free-3d-models/blue-sedan-car",
+    "license": "CC0",
+    "sha256": "f46e9d8edc394d70daa2f11095393fff79bd782887e1e35a2a1d007d3d2b9833",
+    "triangles": [
+      8500,
+      5671
+    ],
+    "original": 19858
+  },
+  "white-taxi-sedan": {
+    "source": "https://mint.gg/free-3d-models/white-taxi-sedan",
+    "license": "CC0",
+    "sha256": "8c7e0b97e3e23dfaea5767481f8bbcacbe512c8119f4ce17e169e105e4c7bfaa",
+    "triangles": [
+      8499,
+      2833
+    ],
+    "original": 19416
+  },
+  "police-suv": {
+    "source": "https://mint.gg/free-3d-models/police-suv",
+    "license": "CC0",
+    "sha256": "c946c579bb533cabe0c5e25fe19acf7ff15ff071555e87fc016b1684bb444b14",
+    "triangles": [
+      8499,
+      5182
+    ],
+    "original": 19160
+  },
+  "ambulance": {
+    "source": "https://mint.gg/free-3d-models/ambulance",
+    "license": "CC0",
+    "sha256": "2f8151a1a30773b207a9df13554e16e7af49494250f501439c3119f3fe9e3ecc",
+    "triangles": [
+      8500,
+      4765
+    ],
+    "original": 19396
+  },
+  "man-in-casual-clothes": {
+    "source": "https://mint.gg/free-3d-models/man-in-casual-clothes",
+    "license": "CC0",
+    "sha256": "b3a25bd422ce6115f305ab94facb96984840ae2df3b081d216796676299f764b",
+    "triangles": [
+      8500,
+      1650
+    ],
+    "original": 19330
+  },
+  "realistic-young-woman": {
+    "source": "https://mint.gg/free-3d-models/realistic-young-woman",
+    "license": "CC0",
+    "sha256": "7fd4da6a2b80e3fc5419450d8f53cf16f0d0c35c702729a73526fc60314b0a5e",
+    "triangles": [
+      8499,
+      1649
+    ],
+    "original": 19840
+  },
+  "realistic-old-man": {
+    "source": "https://mint.gg/free-3d-models/realistic-old-man",
+    "license": "CC0",
+    "sha256": "42739e7976fa75a7412db5012de205f4b1256b01e4387150242a28ef7223f6b7",
+    "triangles": [
+      8500,
+      1650
+    ],
+    "original": 19880
+  },
+  "realistic-woman": {
+    "source": "https://mint.gg/free-3d-models/realistic-woman",
+    "license": "CC0",
+    "sha256": "5a6f8dd25f101129cd9354af381a032fde781f83c8ba0cbb7a7ecb07f4783e0e",
+    "triangles": [
+      8499,
+      1649
+    ],
+    "original": 19090
+  },
+  "realistic-man": {
+    "source": "https://mint.gg/free-3d-models/realistic-man",
+    "license": "CC0",
+    "sha256": "a5e57c33f8f0347a049c4a62cb50afa330f6b2b7f7a6adece90824422b8ed2ae",
+    "triangles": [
+      8499,
+      1650
+    ],
+    "original": 19622
+  },
+  "realistic-young-man": {
+    "source": "https://mint.gg/free-3d-models/realistic-young-man",
+    "license": "CC0",
+    "sha256": "37e7b7fadb44331b6ffff40198d9993a48194ced98d05fde7ddaf985649760f9",
+    "triangles": [
+      8500,
+      1904
+    ],
+    "original": 19988
+  },
+  "paramedic": {
+    "source": "https://mint.gg/free-3d-models/paramedic",
+    "license": "CC0",
+    "sha256": "7aeb011f5ec6df1d4ceb9d652d25492fc26bfac42343e417bd75d73551f4fea1",
+    "triangles": [
+      8500,
+      2495
+    ],
+    "original": 19128
+  }
+}

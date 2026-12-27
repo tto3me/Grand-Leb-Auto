@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Chehim",
+    "panels": 25766,
+    "trees": 3710,
+    "meshes": 218,
+    "wallBytes": 7420608,
+    "tileBytes": 61654652,
+    "median": 5.599999964237213,
+    "p95": 5.900000035762787
+  },
+  {
+    "name": "Beirut",
+    "panels": 35428,
+    "trees": 1884,
+    "meshes": 225,
+    "wallBytes": 10203264,
+    "tileBytes": 66000820,
+    "median": 5.599999964237213,
+    "p95": 6.300000011920929
+  },
+  {
+    "name": "Chehim",
+    "panels": 25766,
+    "trees": 3710,
+    "meshes": 218,
+    "wallBytes": 7420608,
+    "tileBytes": 61654652,
+    "median": 5.599999964237213,
+    "p95": 6
+  }
+]

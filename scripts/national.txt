@@ -1,0 +1,8 @@
+| Beirut and Greater Beirut | Beirut, Hamra, Raouché, Achrafieh, Gemmayze, Mar Mikhael, Downtown, Verdun, Ain el-Mreisseh, Ras Beirut, Bourj Hammoud, Sin el-Fil, Jdeideh, Hazmieh, Chiyah, Baabda, Hadath, Furn el-Chebbak |
+| Mount Lebanon — coast and Metn/Keserwan | Jounieh, Jbeil/Byblos, Dora, Antelias, Jal el-Dib, Dbayeh, Zouk Mikael, Zouk Mosbeh, Kaslik, Ghazir, Harissa, Bikfaya, Broummana, Beit Mery, Faraya, Faqra, Kfardebian, Mzaar, Laklouk, Baskinta |
+| Mount Lebanon — Aley and Chouf | Aley, Bhamdoun, Souk el-Gharb, Khaldeh, Damour, Deir el-Qamar, Beit ed-Dine, Baakline, Barouk, Mokhtara, Maasser el-Chouf, Niha, Iklim al-Kharroub |
+| North and Akkar | Tripoli, Mina/El Mina, Beddawi, Batroun, Chekka, Amchit, Anfeh, Amioun, Kousba, Zgharta, Ehden, Bcharre, Hasroun, Douma, Sir el-Danniyeh, Halba, Qoubaiyat, Bebnine, Miniyeh, Akkar al-Atika |
+| Beqaa | Zahle, Chtaura, Taanayel, Bar Elias, Qab Elias, Anjar, Riyaq, Joub Jannine, Rachaya, Saghbine, West Beqaa |
+| Baalbek-Hermel | Baalbek, Hermel, Deir el-Ahmar, Labweh, Arsal, Ras Baalbek |
+| South | Saida/Sidon, Sour/Tyre, Ghaziyeh, Sarafand, Adloun, Jiyyeh-Saida coastal corridor, Jezzine, Maghdouche, Qana, Naqoura |
+| Nabatieh | Nabatieh, Bint Jbeil, Tebnine, Marjayoun, Khiam, Hasbaya |

@@ -1,0 +1,33 @@
+{
+  "matched": 1395,
+  "fronts": {
+    "none": 118,
+    "parking": 944,
+    "retail": 333
+  },
+  "solar": {
+    "False": 657,
+    "True": 305,
+    "None": 433
+  },
+  "osm": {
+    "traffic_signals": 235,
+    "crossing": 339,
+    "tree": 4681,
+    "fence": 1077,
+    "wall": 3671,
+    "bus_stop": 457,
+    "fuel": 1028,
+    "bollard": 10,
+    "parking_entrance": 48,
+    "stop": 5,
+    "pole": 135,
+    "street_lamp": 285,
+    "wire": 108,
+    "retaining_wall": 335
+  },
+  "hashes": {
+    "urban-0-0.json": "4b5a74f5aecddfebec3f588c0a9cafb6fa7c48b76438289663c45f0f0ba7295f",
+    "urban-2-0.json": "6bd6acedb71f64df87725294ebe76c3c42fcb23e861cdacd14c84d5ce7feccd5"
+  }
+}

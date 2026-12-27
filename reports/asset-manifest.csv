@@ -1,0 +1,42 @@
+Asset,Origin,Use,Status
+OSM Lebanon 261222,https://download.geofabrik.de/asia/lebanon/lebanon-261222.osm.pbf,Places roads buildings land cover boundary,ODbL 1.0
+GLO-30,https://copernicus-dem-30m.s3.amazonaws.com/readme.html,Modified terrain and relief,Copernicus DEM public license
+GeoNames LB,https://download.geonames.org/export/dump/LB.zip,Supplementary coordinates,CC BY 4.0
+Touring S / Heritage 86 / Summit 4,src/car.ts,Unbranded game models,Original prototypes
+Building and tree geometry sky and road markings,src/world.ts and src/materials.ts,Procedural detail,Original
+Asphalt 02,https://polyhaven.com/a/asphalt_02,Rob Tuytel diffuse normal roughness,CC0
+Aerial Grass Rock,https://polyhaven.com/a/aerial_grass_rock,Rob Tuytel terrain,CC0
+Rock Face,https://polyhaven.com/a/rock_face,Greg Zaal and Dario Barresi terrain,CC0
+Plastered Wall,https://polyhaven.com/a/plastered_wall,Amal Kumar plaster,CC0
+Engine and horn,src/main.ts,Web Audio synthesis,Original procedural
+Inter and Barlow Condensed,Fontsource,Interface,SIL OFL
+Lucide,lucide,Icons,See credits.txt
+Three.js,three,3D rendering,MIT
+Microsoft Global ML Building Footprints,https://github.com/microsoft/GlobalMLBuildingFootprints,Supplementary filtered outlines,CDLA Permissive 2.0
+Clay Roof Tiles,https://polyhaven.com/a/clay_roof_tiles,Roof textures,CC0
+Large Sandstone Blocks,https://polyhaven.com/a/large_sandstone_blocks,Wall details,CC0
+Copernicus Sentinel-2 L2A,https://registry.opendata.aws/sentinel-2-l2a-cogs/,Reprojected 26 October 2024 true colour overview,Modified Copernicus Sentinel data 2024
+Beirut and Tripoli street photos,reports/streets.json,Colour reference only,CC BY 4.0
+Mohammad Al-Amin Mosque photo,reports/streets.json,Architectural reference only,CC BY-SA 4.0
+Brushed Concrete,https://polyhaven.com/a/brushed_concrete,Dimitrios Savva and Dario Barresi pavement PBR,CC0
+Qwantani skies,https://polyhaven.com/a/qwantani_afternoon_puresky,Afternoon sunset and dusk HDRI by Greg Zaal and Jarod Guest,CC0
+Height maps,reports/effects.json,Asphalt sandstone and exposed rock,CC0
+
+Baalbek stereo,https://www.loc.gov/item/2019692659/,Relative depth,LOC Matson Collection
+Beirut Built Environment Database,https://beiruturbanlab.com/,Building metadata and edge matches,See credits for attribution
+Microsoft building height,https://github.com/microsoft/buildings,Neighbourhood estimates,CDLA-Permissive-2.0
+red-sedan-car,https://mint.gg/free-3d-models/red-sedan-car,Mint 3D model,CC0 1.0
+1990s-luxury-sedan,https://mint.gg/free-3d-models/1990s-luxury-sedan,Mint 3D model,CC0 1.0
+silver-luxury-suv,https://mint.gg/free-3d-models/silver-luxury-suv,Mint 3D model,CC0 1.0
+silver-sedan-car,https://mint.gg/free-3d-models/silver-sedan-car,Mint 3D model,CC0 1.0
+blue-sedan-car,https://mint.gg/free-3d-models/blue-sedan-car,Mint 3D model,CC0 1.0
+white-taxi-sedan,https://mint.gg/free-3d-models/white-taxi-sedan,Mint 3D model,CC0 1.0
+police-suv,https://mint.gg/free-3d-models/police-suv,Mint 3D model,CC0 1.0
+ambulance,https://mint.gg/free-3d-models/ambulance,Mint 3D model,CC0 1.0
+man-in-casual-clothes,https://mint.gg/free-3d-models/man-in-casual-clothes,Mint 3D model,CC0 1.0
+realistic-young-woman,https://mint.gg/free-3d-models/realistic-young-woman,Mint 3D model,CC0 1.0
+realistic-old-man,https://mint.gg/free-3d-models/realistic-old-man,Mint 3D model,CC0 1.0
+realistic-woman,https://mint.gg/free-3d-models/realistic-woman,Mint 3D model,CC0 1.0
+realistic-man,https://mint.gg/free-3d-models/realistic-man,Mint 3D model,CC0 1.0
+realistic-young-man,https://mint.gg/free-3d-models/realistic-young-man,Mint 3D model,CC0 1.0
+paramedic,https://mint.gg/free-3d-models/paramedic,Mint 3D model,CC0 1.0

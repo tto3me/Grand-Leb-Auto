@@ -1,0 +1,34 @@
+[
+  {
+    "id": 32040583,
+    "surface": "asphalt",
+    "loose": false,
+    "mask": "#44474a"
+  },
+  {
+    "id": 32040428,
+    "surface": "asphalt",
+    "lanes": "3",
+    "loose": false,
+    "mask": "#44474a"
+  },
+  {
+    "id": 1273808299,
+    "surface": "unpaved",
+    "loose": true,
+    "mask": "#3ae222"
+  },
+  {
+    "id": 1301541128,
+    "surface": "concrete",
+    "loose": false,
+    "mask": "#3aa520"
+  },
+  {
+    "id": 357017033,
+    "surface": "paving_stones",
+    "lanes": "2",
+    "loose": false,
+    "mask": "#3a721a"
+  }
+]

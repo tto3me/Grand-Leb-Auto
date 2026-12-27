@@ -1,0 +1,43 @@
+{
+  "osm": 799910,
+  "satellite": 166852,
+  "skipped": 41,
+  "groups": 2578,
+  "degenerate": 17,
+  "family": {
+    "terrace": 166375,
+    "outbuilding": 130663,
+    "plaster": 180482,
+    "stone": 199888,
+    "industrial": 7844,
+    "villa": 148857,
+    "modern": 40884,
+    "apartments": 67874,
+    "greenhouse": 18809,
+    "commercial": 1041,
+    "mosque": 1077,
+    "sanctuary": 898,
+    "civic": 728,
+    "shop": 543,
+    "ruins": 563,
+    "frame": 178
+  },
+  "heights": {
+    "estimate": 677982,
+    "neighbourhood": 275664,
+    "BBED": 10053,
+    "levels": 1631,
+    "height": 811
+  },
+  "roof": {
+    "flat": 628968,
+    "hipped": 308498,
+    "gabled": 27559,
+    "dome": 1103,
+    "onion": 2,
+    "half-hipped": 1,
+    "many": 3,
+    "double_saltbox": 1,
+    "pyramidal": 6
+  }
+}

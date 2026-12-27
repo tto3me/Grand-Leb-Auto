@@ -1,0 +1,12 @@
+imagecodecs==2026.11.11
+numpy==2.4.2
+osmium==4.4.0
+scipy==1.18.0
+shapely==2.2.0
+tifffile==2026.12.12
+pyproj
+pillow
+
+opencv-python-headless
+
+meshoptimizer

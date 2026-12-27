@@ -1,0 +1,54 @@
+[
+  {
+    "asset": "qwantani_afternoon_puresky",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_afternoon_puresky_2k.hdr",
+    "md5": "e6e21b36c07538bc73ae0ce56f0ecfea"
+  },
+  {
+    "asset": "qwantani_sunset_puresky",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_sunset_puresky_2k.hdr",
+    "md5": "b918af5fefb341535961ffdad5fab7bc"
+  },
+  {
+    "asset": "qwantani_dusk_1_puresky",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Jarod Guest": "Processing"
+    },
+    "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/qwantani_dusk_1_puresky_2k.hdr",
+    "md5": "3aef40e5b288049a9c1b6ca1cb043f17"
+  },
+  {
+    "asset": "rock_face",
+    "authors": {
+      "Greg Zaal": "Photography",
+      "Dario Barresi": "Processing"
+    },
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rock_face/rock_face_disp_1k.jpg",
+    "md5": "d62dbfc8ac05ec72c2b66f862028c03c"
+  },
+  {
+    "asset": "asphalt_02",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_02/asphalt_02_disp_1k.jpg",
+    "md5": "2699b93c9eacfcf2e10582bccf849287"
+  },
+  {
+    "asset": "large_sandstone_blocks",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/large_sandstone_blocks/large_sandstone_blocks_disp_1k.jpg",
+    "md5": "256985c4dfc25235546063a2da36e3f1"
+  }
+]

@@ -1,0 +1,1 @@
+{"compilerOptions":{"noEmit":true,"target":"es2022","moduleResolution":"bundler","module":"esnext","skipLibCheck":true,"types":["vite/client"],"strict":false},"include":["src"]}

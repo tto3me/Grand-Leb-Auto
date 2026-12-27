@@ -1,0 +1,8 @@
+{
+  "source": "https://tile.loc.gov/storage-services/master/pnp/matpc/01100/01163u.tif",
+  "sha256": "21bad449da1a2103fa6330656254dddf98143bc7adb540d9dcbb350c76a9b637",
+  "inliers": 3051,
+  "medianVerticalPixels": 0.35617828369140625,
+  "points": 176979,
+  "units": "relative, uncalibrated"
+}

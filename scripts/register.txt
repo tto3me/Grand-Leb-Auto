@@ -1,0 +1,35 @@
+| Chehim / Chhim | شحيم | North |
+| Barja | برجا | North |
+| Ketermaya | كترمايا | North |
+| Daraya / Daraiya | داريا | North |
+| Anout / Ainout / Aanout | عانوت | North |
+| Mazboud | مزبود | North |
+| Dalhoun | دلهون | North |
+| Mghayriyeh | المغيرية | North |
+| Sibline / Siblin | سبلين | North |
+| Jiyeh / Jiyyeh / Jieh | الجية | North |
+| Jadra / Jedra | جدرا | North |
+| Rmeileh | الرميلة | North |
+| Wardaniyeh / Ouardaniyeh | الوردانية | North |
+| Baassir | بعاصير | North |
+| Haret Baassir | حارة بعاصير | Associated settlement |
+| Dahr El Mghara | ضهر المغارة | North |
+| Bourjein / Borjein | البرجين | North |
+| Mrayjat / Mreijat | المريجات | Associated settlement |
+| Alman / Aalmane | علمان | North |
+| Mazraat El Barghoutiyeh | مزرعة البرغوتية | Associated settlement |
+| Joun | جون | South |
+| Bsaba / Bassaba (Chouf) | بسابا | South |
+| Hasrout | حصروت | South |
+| Zaarouriyeh | الزعرورية | South |
+| Mtolleh / Matallah | المطلة | South |
+| Mazraat El Dahr | مزرعة الضهر | South |
+| Dibbiyeh / Debbiyeh | الدبية | Regional |
+| Ain El Hour / Ain El Haour | عين الحور | Regional |
+| Wadi El Zeineh / Ouadi Ez-Zayni | وادي الزينة | Associated settlement |
+| Jleiliyeh | الجليلية | Regional candidate |
+| Bzina | بزينا | Associated settlement |
+| Majdalouna | مجدلونا | Regional candidate |
+| Mazmoura | مزمورة | Regional candidate |
+| Gharifeh | غريفة | Boundary-area candidate |
+| Bayqoun | بيقون | Boundary-area candidate |

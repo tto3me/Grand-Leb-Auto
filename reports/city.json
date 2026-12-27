@@ -1,0 +1,38 @@
+[
+  {
+    "quality": "Medium",
+    "weather": "Clear",
+    "cars": 13,
+    "walkers": 13,
+    "photos": 1,
+    "tiles": 9,
+    "rain": false,
+    "median": 5.699999988079071,
+    "p95": 10.799999952316284,
+    "rendered": 5
+  },
+  {
+    "quality": "High",
+    "weather": "Rain",
+    "cars": 19,
+    "walkers": 22,
+    "photos": 1,
+    "tiles": 9,
+    "rain": true,
+    "median": 5.899999976158142,
+    "p95": 11.199999988079071,
+    "rendered": 8
+  },
+  {
+    "quality": "Low",
+    "weather": "Changing",
+    "cars": 6,
+    "walkers": 6,
+    "photos": 1,
+    "tiles": 9,
+    "rain": true,
+    "median": 5.5,
+    "p95": 6.800000011920929,
+    "rendered": 2
+  }
+]

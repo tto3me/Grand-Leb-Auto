@@ -1,0 +1,246 @@
+[
+  {
+    "name": "Chehim",
+    "styles": {
+      "plaster": 239,
+      "stone": 485,
+      "villa": 249,
+      "terrace": 223,
+      "outbuilding": 35,
+      "apartments": 135,
+      "modern": 52,
+      "industrial": 1,
+      "mosque": 2
+    },
+    "speed": 5.991531498839863
+  },
+  {
+    "name": "Beirut",
+    "styles": {
+      "modern": 613,
+      "commercial": 27,
+      "apartments": 671,
+      "civic": 45,
+      "villa": 70,
+      "terrace": 76,
+      "plaster": 80,
+      "stone": 29,
+      "outbuilding": 25,
+      "shop": 2,
+      "mosque": 8,
+      "frame": 1,
+      "sanctuary": 5,
+      "industrial": 6
+    },
+    "speed": 5.420592406121153
+  },
+  {
+    "name": "Tripoli",
+    "styles": {
+      "sanctuary": 3,
+      "apartments": 432,
+      "modern": 393,
+      "industrial": 14,
+      "villa": 102,
+      "plaster": 100,
+      "terrace": 111,
+      "stone": 74,
+      "commercial": 2,
+      "mosque": 8,
+      "outbuilding": 1,
+      "civic": 1
+    },
+    "speed": 5.068864705480624
+  },
+  {
+    "name": "Zahle",
+    "styles": {
+      "commercial": 16,
+      "plaster": 340,
+      "apartments": 401,
+      "stone": 265,
+      "villa": 302,
+      "modern": 145,
+      "terrace": 313,
+      "mosque": 1,
+      "outbuilding": 100,
+      "industrial": 7,
+      "sanctuary": 5,
+      "shop": 4,
+      "civic": 4
+    },
+    "speed": 4.27607635588385
+  },
+  {
+    "name": "Baalbek",
+    "styles": {
+      "modern": 265,
+      "plaster": 854,
+      "stone": 541,
+      "terrace": 798,
+      "villa": 431,
+      "outbuilding": 663,
+      "apartments": 821,
+      "shop": 1,
+      "mosque": 4,
+      "sanctuary": 1,
+      "industrial": 1
+    },
+    "speed": 4.72884823697898
+  },
+  {
+    "name": "Tyre",
+    "styles": {
+      "mosque": 5,
+      "apartments": 376,
+      "villa": 57,
+      "modern": 104,
+      "shop": 15,
+      "plaster": 167,
+      "terrace": 155,
+      "stone": 105,
+      "outbuilding": 189,
+      "industrial": 9,
+      "sanctuary": 1,
+      "commercial": 3,
+      "civic": 1
+    },
+    "speed": 4.935040685604767
+  },
+  {
+    "name": "Nabatieh",
+    "styles": {
+      "villa": 200,
+      "apartments": 422,
+      "terrace": 270,
+      "plaster": 281,
+      "stone": 280,
+      "modern": 131,
+      "outbuilding": 570,
+      "mosque": 6,
+      "commercial": 3,
+      "shop": 3,
+      "civic": 2,
+      "sanctuary": 2,
+      "industrial": 3,
+      "greenhouse": 2
+    },
+    "speed": 4.576191300946602
+  },
+  {
+    "name": "Jounieh",
+    "styles": {
+      "apartments": 556,
+      "sanctuary": 5,
+      "villa": 250,
+      "terrace": 231,
+      "modern": 179,
+      "stone": 183,
+      "commercial": 2,
+      "plaster": 195,
+      "outbuilding": 26,
+      "industrial": 15,
+      "civic": 1
+    },
+    "speed": 4.914797691110819
+  },
+  {
+    "name": "Bcharre",
+    "styles": {
+      "apartments": 30,
+      "terrace": 200,
+      "villa": 123,
+      "stone": 164,
+      "plaster": 205,
+      "modern": 6,
+      "outbuilding": 138,
+      "sanctuary": 3
+    },
+    "speed": 6.279668437961567
+  },
+  {
+    "name": "Saida",
+    "styles": {
+      "apartments": 390,
+      "modern": 139,
+      "commercial": 76,
+      "civic": 24,
+      "shop": 71,
+      "outbuilding": 50,
+      "villa": 64,
+      "plaster": 95,
+      "terrace": 90,
+      "stone": 82,
+      "mosque": 12,
+      "sanctuary": 5,
+      "industrial": 5,
+      "greenhouse": 1
+    },
+    "speed": 4.909147369558775
+  },
+  {
+    "name": "Aley",
+    "styles": {
+      "villa": 114,
+      "stone": 188,
+      "modern": 349,
+      "apartments": 351,
+      "terrace": 79,
+      "plaster": 81,
+      "industrial": 3,
+      "mosque": 2,
+      "commercial": 5,
+      "shop": 6,
+      "outbuilding": 8,
+      "sanctuary": 1,
+      "civic": 1
+    },
+    "speed": 5.53845847942292
+  },
+  {
+    "name": "Mazboud",
+    "styles": {
+      "terrace": 150,
+      "plaster": 177,
+      "stone": 262,
+      "villa": 154,
+      "outbuilding": 65,
+      "modern": 7,
+      "civic": 1,
+      "apartments": 17,
+      "frame": 1,
+      "mosque": 1,
+      "industrial": 2
+    },
+    "speed": 4.887185474437469
+  },
+  {
+    "name": "Hermel",
+    "styles": {
+      "terrace": 241,
+      "villa": 234,
+      "stone": 204,
+      "plaster": 223,
+      "industrial": 5
+    },
+    "speed": 4.3618795881791375
+  },
+  {
+    "name": "Halba",
+    "styles": {
+      "apartments": 145,
+      "industrial": 13,
+      "stone": 190,
+      "villa": 213,
+      "terrace": 250,
+      "modern": 43,
+      "plaster": 244,
+      "outbuilding": 93,
+      "commercial": 2,
+      "mosque": 2,
+      "civic": 2,
+      "greenhouse": 11
+    },
+    "speed": 4.982856133376291
+  }
+]
