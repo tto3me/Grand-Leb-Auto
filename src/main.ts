@@ -185,8 +185,11 @@ async function travel(p,initial=false){
   const pilot=p===atlas.places[0]
   const [x,z,id]=pilot?[315.6,48.1,5432]:p.spawn,i=Math.floor(x/512),j=Math.floor(z/512)
   const data=await world.load(i,j)
-  const candidates=data[0].filter(r=>pilot?r[5]===id:r[5]===id||r[6]===id)
-  const r=candidates.sort((a,b)=>score(b)-score(a))[0]
+  // Landmarks added without a surveyed road node start on the nearest mapped road.
+  let near=[]
+  if(id==null)for(let a=i-1;a<=i+1;a++)for(let b=j-1;b<=j+1;b++)near.push(...(await world.load(a,b))[0])
+  const candidates=id==null?near:data[0].filter(r=>pilot?r[5]===id:r[5]===id||r[6]===id)
+  const r=id==null?candidates.filter(r=>r[4]>=3).sort((a,b)=>segment(x,z,a)[0]-segment(x,z,b)[0])[0]:candidates.sort((a,b)=>score(b)-score(a))[0]
   function score(r){return r[4]*10+Math.min(25,Math.hypot(r[2]-r[0],r[3]-r[1]))}
   if(!r)throw Error('Missing road')
   const sx=(r[0]+r[2])/2,sz=(r[1]+r[3])/2

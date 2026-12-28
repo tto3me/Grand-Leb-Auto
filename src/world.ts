@@ -1,5 +1,6 @@
 import {Sea,shoreField} from './sea'
 import {sanctuary,temple} from './heritage'
+import {landmark,places as landmarkPlaces} from './landmarks'
 import {roadside} from './roadside'
 import {mixedSurface,finishes} from './pbr'
 import {Streetscape} from './architecture'
@@ -74,6 +75,7 @@ export class World{
   aerial.image=overview.canvas;aerial.needsUpdate=true
   this.architecture=data;this.chouf=chouf;
   chouf.landmarks.push({id:201251194,en:'Mohammad Al-Amin Mosque',ar:'جامع محمد الأمين',alt:'Mohammad Al-Amin Mosque Muhammad al amin Blue Mosque Beirut جامع محمد الأمين',kind:'landmark',zone:'',x:1944,z:-30089,spawn:[1985.65,-30003.5,900554]})
+  chouf.landmarks.push(...landmarkPlaces)
   this.coverage=new Set(coverage)
   this.relief=new Int16Array(relief);this.outlines=new Set(outline.manifest)
   for(const key in outline.density)data.density[key]=Math.min(99,(data.density[key]||0)+outline.density[key])
@@ -400,6 +402,7 @@ export class World{
    if(kind==='demolished'||kind==='destroyed')continue
    if(pts.length<3)continue
    const xs=pts.map(p=>p[0]),zs=pts.map(p=>p[1]),ys=pts.map(([x,z])=>surface(x,z))
+   if(landmark(id,pts,ys,{part,streets,lines})){bounds.push([Math.min(...xs),Math.min(...zs),Math.max(...xs),Math.max(...zs)]);continue}
    if(this.chouf.ruins.includes(id)||kind==='ruins'){
     // Only the perimeter is known. Stagger block joints and leave the ruins open.
     const datum=Math.max(...ys)
